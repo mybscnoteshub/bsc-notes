@@ -222,4 +222,69 @@ y4+=D('🔬 Mitosis','Major_events_in_mitosis.svg','कोशिका विभ
 y4+=D('🍃 Leaf','Leaf_anatomy.svg','रंध्र, जाइलम, फ्लोएम।','Stomata, xylem and phloem.');
 y4+=D('👁️ Human Eye','Schematic_diagram_of_the_human_eye_en.svg','कॉर्निया, लेंस, रेटिना।','Cornea, lens and retina.');
 yearCard('🎓 BSc 4th Year - Full Notes','🎓 BSc 4th Year','linear-gradient(135deg,#dc2626,#f59e0b)',y4);
+      </script><script>
+let sbox=document.createElement('div');
+sbox.innerHTML='<input id="searchBox" placeholder="🔍 Question dhundho... jaise mitochondria, DNA, pH" style="width:100%;padding:16px;font-size:17px;border:2px solid #6d28d9;border-radius:15px;box-sizing:border-box;margin-bottom:10px">';
+menu.prepend(sbox);
+document.getElementById('searchBox').addEventListener('input',function(){
+ let v=this.value.toLowerCase().trim();
+ if(v.length<3)return;
+ menu.style.display='none';
+ document.querySelectorAll('.card').forEach(c=>{
+  let found=false;
+  c.querySelectorAll('details').forEach(d=>{
+   if(d.innerText.toLowerCase().includes(v)){d.style.display='block';d.open=true;found=true}
+   else d.style.display='none';
+  });
+  c.style.display=found?'block':'none';
+ });
+ window.scrollTo(0,0);
+});
+document.querySelectorAll('details').forEach(d=>{
+ let p=d.querySelector('p');if(!p)return;
+ let vb=document.createElement('button');vb.innerText='🔊 Suno - Hindi me';
+ vb.style.cssText='padding:10px 16px;margin-top:10px;font-weight:bold;border:0;border-radius:10px;background:#059669;color:#fff';
+ vb.onclick=function(e){e.preventDefault();speechSynthesis.cancel();
+  let t=p.innerText.replace(/🇮🇳|🇬🇧/g,'').split('🇬🇧')[0];
+  let u=new SpeechSynthesisUtterance(t);u.lang='hi-IN';u.rate=0.9;speechSynthesis.speak(u)};
+ p.appendChild(document.createElement('br'));p.appendChild(vb);
+});
+let mcqs=[
+["कोशिका का पावरहाउस कौन है?",["राइबोसोम","माइटोकॉन्ड्रिया","केन्द्रक","गॉल्जी काय"],1],
+["DNA में A किससे जुड़ता है?",["G","C","T","U"],2],
+["प्रकाश संश्लेषण कहाँ होता है?",["माइटोकॉन्ड्रिया","हरितलवक","केन्द्रक","रसधानी"],1],
+["मानव में गुणसूत्र कितने हैं?",["23","44","46","48"],2],
+["pH का सूत्र क्या है?",["log[H+]","-log[H+]","log[OH-]","1/log[H+]"],1],
+["हृदय में कितने कक्ष हैं?",["2","3","4","5"],2],
+["इंसुलिन कहाँ बनता है?",["यकृत","अग्न्याशय","गुर्दा","थायरॉइड"],1],
+["आनुवंशिकी का जनक कौन है?",["डार्विन","मेंडल","लैमार्क","वॉटसन"],1],
+["प्रोटीन कहाँ बनता है?",["राइबोसोम","लाइसोसोम","केन्द्रक","झिल्ली"],0],
+["C4 पौधा कौन सा है?",["गेहूँ","चावल","मक्का","आलू"],2],
+["कार्नो दक्षता का सूत्र?",["1-T1/T2","1-T2/T1","T2/T1","T1/T2"],1],
+["आत्मघाती थैली किसे कहते हैं?",["गॉल्जी","लाइसोसोम","राइबोसोम","केन्द्रक"],1],
+["मलेरिया किससे होता है?",["वायरस","प्लाज्मोडियम","जीवाणु","कवक"],1],
+["E = mc² किसने दिया?",["न्यूटन","आइंस्टीन","बोर","प्लांक"],1],
+["जाइलम क्या ले जाता है?",["खाना","पानी","हॉर्मोन","ऑक्सीजन"],1],
+["एकसंकर क्रॉस अनुपात?",["9:3:3:1","3:1","1:1","1:2:1"],1],
+["सबसे बड़ी धमनी कौन सी है?",["शिरा","महाधमनी","केशिका","फुफ्फुस धमनी"],1],
+["ATP का पूरा नाम?",["एडेनोसिन ट्राइफॉस्फेट","एडेनिन ट्राइफॉस्फेट","एमीनो ट्राइफॉस्फेट","एडेनोसिन डाइफॉस्फेट"],0],
+["टॉलेन परीक्षण कौन देता है?",["कीटोन","एल्डिहाइड","एल्कोहॉल","ईथर"],1],
+["रेटिना पर कैसी तस्वीर बनती है?",["सीधी","उल्टी","बड़ी","रंगीन नहीं"],1]
+];
+let mcard=document.createElement('div');mcard.className='card';mcard.style.display='none';
+document.querySelector('.box').appendChild(mcard);
+let score=0,qi=0,timer;
+function showQ(){
+ if(qi>=mcqs.length){clearInterval(timer);
+  mcard.innerHTML='<h2>🏆 Test Khatam!</h2><h1>'+score+' / '+mcqs.length+'</h1><p>'+(score>=15?'🔥 Bahut badhiya bhai!':score>=10?'👍 Achha hai, thodi aur practice kar':'💪 Koi baat nahi, notes padh ke phir try kar')+'</p><button onclick="document.querySelectorAll(\'.card\').forEach(x=>x.style.display=\'none\');menu.style.display=\'block\'" style="padding:14px 22px;font-weight:bold;border:0;border-radius:12px;background:#6d28d9;color:#fff">⬅ Home</button>';
+  return}
+ let q=mcqs[qi];
+ mcard.innerHTML='<h3>🎯 MCQ Test &nbsp;|&nbsp; Question '+(qi+1)+'/'+mcqs.length+' &nbsp;|&nbsp; ⏱️ <span id="tm">600</span>s &nbsp;|&nbsp; Score: '+score+'</h3><h2 style="text-align:left">'+q[0]+'</h2>'+q[1].map((o,i)=>'<button onclick="ans('+i+')" style="display:block;width:100%;padding:15px;margin:10px 0;font-size:17px;text-align:left;border:2px solid #ddd;border-radius:12px;background:#fff">'+String.fromCharCode(65+i)+'. '+o+'</button>').join('');
+}
+window.ans=function(i){if(i===mcqs[qi][2])score++;qi++;showQ()};
+let mbtn=document.createElement('button');mbtn.innerText='🎯 MCQ Test - Timer Ke Saath';
+mbtn.style.cssText='display:block;width:100%;padding:18px;margin:12px 0;font-size:20px;font-weight:bold;border:0;border-radius:15px;background:linear-gradient(135deg,#0891b2,#059669);color:#fff';
+mbtn.onclick=()=>{menu.style.display='none';document.querySelectorAll('.card').forEach(x=>x.style.display='none');mcard.style.display='block';score=0;qi=0;showQ();window.scrollTo(0,0);
+ clearInterval(timer);let sec=600;timer=setInterval(()=>{sec--;let t=document.getElementById('tm');if(t)t.innerText=sec;if(sec<=0){qi=mcqs.length;showQ()}},1000)};
+menu.appendChild(mbtn);
       </script></body></html>
