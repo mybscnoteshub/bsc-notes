@@ -74,4 +74,47 @@ document.querySelectorAll('.dia').forEach(d=>{
  let t=d.querySelector('h3')?d.querySelector('h3').innerText:'';
  for(let k in hindi){if(t.includes(k)&&!d.innerHTML.includes('🇮🇳')){d.innerHTML+='<div style="text-align:left;background:#ecfdf5;padding:10px;border-radius:10px;margin-top:8px">'+hindi[k]+'</div>'}}
 });
+  </script><script>
+function yearCard(title,btnText,color,html){
+ let c=document.createElement('div');c.className='card';c.style.display='none';
+ c.innerHTML='<button onclick="document.querySelectorAll(\'.card\').forEach(x=>x.style.display=\'none\');menu.style.display=\'block\';window.scrollTo(0,0)" style="padding:12px 20px;margin-bottom:15px;font-weight:bold;border:0;border-radius:10px;background:#6d28d9;color:#fff">⬅ Back - Home</button><h2>'+title+'</h2>'+html;
+ document.querySelector('.box').appendChild(c);
+ let b=document.createElement('button');b.innerText=btnText;
+ b.style.cssText='display:block;width:100%;padding:18px;margin:12px 0;font-size:20px;font-weight:bold;border:0;border-radius:15px;background:'+color+';color:#fff';
+ b.onclick=()=>{menu.style.display='none';document.querySelectorAll('.card').forEach(x=>x.style.display='none');c.style.display='block';window.scrollTo(0,0)};
+ menu.appendChild(b);
+}
+function Q(q,a){return '<details><summary>'+q+'</summary><p>'+a+'</p></details>'}
+function D(t,f,h,e){return '<div class="dia"><h3>'+t+'</h3><img src="https://commons.wikimedia.org/wiki/Special:FilePath/'+f+'?width=1000" style="width:100%;border-radius:10px;background:#fff"><div style="text-align:left;background:#ecfdf5;padding:10px;border-radius:10px">🇮🇳 '+h+'</div><div style="text-align:left;background:#eff6ff;padding:10px;border-radius:10px;margin-top:6px">🇬🇧 '+e+'</div></div>'}
+let y2='';
+y2+='<h3>🦁 Zoology - 2nd Year</h3>';
+y2+=Q('मानव पाचन तंत्र समझाओ / Explain human digestive system','🇮🇳 मुँह से भोजन शुरू होता है, लार में एमाइलेज स्टार्च तोड़ता है। आमाशय में HCl और पेप्सिन प्रोटीन तोड़ते हैं। छोटी आंत में पित्त, अग्न्याशय रस और आंत रस से पाचन पूरा होता है और विली से अवशोषण होता है।<br>🇬🇧 Digestion starts in mouth, stomach digests protein, small intestine completes digestion and absorbs food through villi.');
+y2+=Q('हृदय की कार्यप्रणाली / Working of heart','🇮🇳 अलिंद खून लेते हैं, निलय खून पंप करते हैं। दायाँ भाग फेफड़ों को गंदा खून, बायाँ भाग पूरे शरीर को साफ़ खून भेजता है। वाल्व खून को उल्टा बहने से रोकते हैं।<br>🇬🇧 Atria receive blood, ventricles pump it. Right side sends blood to lungs, left side to whole body.');
+y2+=Q('नेफ्रॉन क्या है? / What is nephron?','🇮🇳 नेफ्रॉन गुर्दे की कार्यात्मक इकाई है। ग्लोमेरुलस में छनन, नलिका में पुनःअवशोषण और स्राव होता है, अंत में मूत्र बनता है।<br>🇬🇧 Nephron is structural and functional unit of kidney, it filters blood and forms urine.');
+y2+=Q('तंत्रिका आवेग कैसे चलता है? / Nerve impulse','🇮🇳 झिल्ली पर Na+ और K+ आयनों के आने-जाने से विद्युत संकेत बनता है, जो एक्सॉन में आगे बढ़ता है और सिनैप्स पर रसायन से अगली कोशिका तक जाता है।<br>🇬🇧 Impulse travels by movement of Na+ and K+ ions and crosses synapse by neurotransmitter.');
+y2+=Q('हार्मोन और एंजाइम में अंतर / Hormone vs Enzyme','🇮🇳 हार्मोन ग्रंथि से खून में जाता है और दूर काम करता है। एंजाइम प्रोटीन है और उसी जगह अभिक्रिया तेज़ करता है।<br>🇬🇧 Hormone travels in blood, enzyme is protein catalyst acting at site of reaction.');
+y2+='<h3>🌿 Botany - 2nd Year</h3>';
+y2+=Q('प्रकाश संश्लेषण की क्रिया / Photosynthesis process','🇮🇳 हरितलवक में प्रकाश अभिक्रिया से ATP और NADPH बनते हैं, फिर कैल्विन चक्र में CO2 से ग्लूकोज़ बनता है। समीकरण: 6CO2+12H2O → C6H12O6+6O2+6H2O<br>🇬🇧 Light reaction makes ATP and NADPH, Calvin cycle uses CO2 to make glucose.');
+y2+=Q('श्वसन के चरण / Stages of respiration','🇮🇳 ग्लाइकोलिसिस कोशिकाद्रव्य में, क्रेब्स चक्र माइटोकॉन्ड्रिया में और ETS से सबसे ज़्यादा ATP बनता है। कुल लगभग 36-38 ATP मिलते हैं।<br>🇬🇧 Glycolysis, Krebs cycle and ETS together produce about 36-38 ATP.');
+y2+=Q('जल अवशोषण और आरोहण / Water absorption and ascent of sap','🇮🇳 जड़ रोम से पानी परासरण द्वारा अंदर आता है और जाइलम में वाष्पोत्सर्जन खिंचाव से ऊपर पत्तियों तक चढ़ता है।<br>🇬🇧 Water enters root hairs by osmosis and rises through xylem by transpiration pull.');
+y2+=Q('पादप हार्मोन के प्रकार / Plant hormones','🇮🇳 ऑक्सिन वृद्धि, जिबरेलिन लंबाई, साइटोकाइनिन कोशिका विभाजन, ABA तनाव और एथिलीन फल पकाने का काम करता है।<br>🇬🇧 Auxin, Gibberellin, Cytokinin, ABA and Ethylene control growth and ripening.');
+y2+=Q('C3 और C4 पौधे / C3 and C4 plants','🇮🇳 C3 में पहला उत्पाद 3-कार्बन PGA, C4 में 4-कार्बन OAA बनता है। C4 पौधे गर्म जगह में ज़्यादा कुशल होते हैं, जैसे मक्का, गन्ना।<br>🇬🇧 C3 first product is PGA, C4 first product is OAA. Maize and sugarcane are C4.');
+y2+='<h3>🧪 Chemistry - 2nd Year</h3>';
+y2+=Q('ऊष्मागतिकी का पहला नियम / First law of thermodynamics','🇮🇳 ऊर्जा न बनती है न नष्ट होती है, सिर्फ रूप बदलती है। ΔU = q + w<br>🇬🇧 Energy can neither be created nor destroyed, only converted. ΔU = q + w');
+y2+=Q('pH और बफर विलयन / pH and buffer','🇮🇳 pH = -log[H+]। बफर विलयन अम्ल या क्षार मिलाने पर भी pH ज़्यादा नहीं बदलने देता, जैसे CH3COOH + CH3COONa।<br>🇬🇧 Buffer resists change in pH on adding small acid or base.');
+y2+=Q('संक्रमण धातुएँ रंगीन क्यों? / Why transition metals are coloured?','🇮🇳 इनमें अधूरे d-कक्षक होते हैं, इलेक्ट्रॉन प्रकाश सोखकर ऊपर जाते हैं, बचा हुआ रंग हमें दिखाई देता है।<br>🇬🇧 Incomplete d-orbitals cause d-d transition and absorption of light.');
+y2+=Q('SN1 और SN2 अभिक्रिया / SN1 vs SN2','🇮🇳 SN1 दो चरण में, कार्बोकैटायन बनता है। SN2 एक चरण में, पीछे से आक्रमण होता है और विन्यास उलट जाता है।<br>🇬🇧 SN1 is two step via carbocation, SN2 is one step with inversion.');
+y2+=Q('एल्डिहाइड और कीटोन में अंतर / Aldehyde vs Ketone','🇮🇳 एल्डिहाइड में -CHO समूह किनारे पर, कीटोन में C=O बीच में होता है। एल्डिहाइड टॉलेन परीक्षण देता है, कीटोन नहीं।<br>🇬🇧 Aldehyde has terminal -CHO and gives Tollen test, ketone does not.');
+y2+='<h3>⚡ Physics - 2nd Year</h3>';
+y2+=Q('ऊष्मागतिकी का दूसरा नियम / Second law','🇮🇳 ऊष्मा अपने आप ठंडी वस्तु से गर्म वस्तु की ओर नहीं जाती। हर प्रक्रम में ब्रह्मांड की एन्ट्रॉपी बढ़ती है।<br>🇬🇧 Heat cannot flow by itself from cold to hot body, entropy of universe increases.');
+y2+=Q('कार्नो इंजन की दक्षता / Carnot engine efficiency','🇮🇳 η = 1 - T2/T1, जहाँ T1 स्रोत और T2 सिंक का केल्विन ताप है। यह सबसे अधिक संभव दक्षता है।<br>🇬🇧 Efficiency η = 1 - T2/T1, maximum possible for any engine.');
+y2+=Q('व्यतिकरण और विवर्तन / Interference vs Diffraction','🇮🇳 व्यतिकरण दो तरंगों के मिलने से, विवर्तन तरंग के किनारे से मुड़ने से होता है।<br>🇬🇧 Interference is superposition of waves, diffraction is bending around edge.');
+y2+=Q('फोटोइलेक्ट्रिक प्रभाव / Photoelectric effect','🇮🇳 प्रकाश पड़ने पर धातु से इलेक्ट्रॉन निकलते हैं। आइंस्टीन: E = hν = φ + Kmax। इससे प्रकाश की कण प्रकृति सिद्ध हुई।<br>🇬🇧 Light ejects electrons from metal, explained by Einstein photon theory.');
+y2+=Q('अर्धचालक क्या है? / Semiconductor','🇮🇳 जिसकी चालकता चालक और कुचालक के बीच हो। n-type में इलेक्ट्रॉन, p-type में होल मुख्य वाहक होते हैं। डायोड और ट्रांजिस्टर इसी से बनते हैं।<br>🇬🇧 Conductivity between conductor and insulator, used in diode and transistor.');
+y2+='<h3>🖼️ HD Diagrams - 2nd Year</h3>';
+y2+=D('🍽️ Digestive System / पाचन तंत्र','Digestive_system_diagram_en.svg','मुँह, ग्रासनली, आमाशय, छोटी-बड़ी आंत, यकृत और अग्न्याशय मिलकर भोजन पचाते हैं।','Mouth, oesophagus, stomach, intestines, liver and pancreas digest food.');
+y2+=D('🩸 Circulatory System / परिसंचरण तंत्र','Circulatory_System_en.svg','हृदय खून पंप करता है, धमनी साफ़ खून ले जाती है, शिरा गंदा खून वापस लाती है।','Heart pumps blood, arteries carry away, veins bring back.');
+y2+=D('☀️ Photosynthesis / प्रकाश संश्लेषण','Photosynthesis.svg','पत्ती सूर्य प्रकाश, पानी और CO2 से ग्लूकोज़ और ऑक्सीजन बनाती है।','Leaf makes glucose and oxygen from sunlight, water and CO2.');
+y2+=D('🔬 Mitosis / समसूत्री विभाजन','Major_events_in_mitosis.svg','प्रोफ़ेज़, मेटाफ़ेज़, एनाफ़ेज़, टीलोफ़ेज़ के बाद एक कोशिका से दो समान कोशिकाएँ बनती हैं।','One cell divides into two identical cells in four stages.');
+yearCard('🎓 BSc 2nd Year - Full Notes','🎓 BSc 2nd Year','linear-gradient(135deg,#059669,#2563eb)',y2);
   </script></body></html>
