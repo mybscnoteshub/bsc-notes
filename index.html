@@ -1,112 +1,19 @@
-<!DOCTYPE html><html lang="hi"><head><meta name="google-site-verification" content="90OAPkg6BmAwoTiNQ0ncoLgO3zpRWZPhxC5kNrD1xME" /><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My BSc Notes Hub</title><style>body{font-family:Arial;margin:0;background:#f3f0ff}header{background:linear-gradient(135deg,#6d28d9,#ec4899);color:#fff;text-align:center;padding:35px 15px}h1{margin:0}.box{max-width:800px;margin:20px auto;padding:15px}.card{background:#fff;border-radius:15px;padding:20px;margin:15px 0;box-shadow:0 2px 10px #ddd}button{background:#7c3aed;color:#fff;border:0;padding:10px 18px;border-radius:20px}details{background:#faf5ff;padding:12px;margin:8px 0;border-radius:10px}summary{cursor:pointer;font-weight:bold}footer{text-align:center;padding:20px;color:#555}</style></head><body>
-<header><h1>🎓 My BSc Notes Hub</h1><p>Zoology + Botany | BSc 1st Semester | Hindi + English</p></header>
-<div class="box"><div class="card"><h2>🦁 Zoology - 50 Questions</h2><div id="z"></div></div>
-<div class="card"><h2>🌿 Botany - 50 Questions</h2><div id="b"></div></div>
+<!DOCTYPE html><html lang="hi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>My BSc Notes Hub</title><style>body{font-family:Arial;margin:0;background:#f3f0ff}header{background:linear-gradient(135deg,#6d28d9,#ec4899);color:#fff;text-align:center;padding:35px 15px}.box{max-width:800px;margin:20px auto;padding:15px}.card{background:#fff;border-radius:15px;padding:20px;margin:15px 0;box-shadow:0 2px 10px #ddd}details{background:#faf5ff;padding:12px;margin:8px 0;border-radius:10px}summary{cursor:pointer;font-weight:bold}.dia{text-align:center;background:#fff7ed;border-radius:12px;padding:15px;margin:10px 0}footer{text-align:center;padding:20px}</style></head><body>
+<header><h1>🎓 My BSc Notes Hub</h1><p>Zoology + Botany + Chemistry + Physics | BSc 1st Semester</p></header><div class="box">
+<div class="card"><h2>🖼️ Important Diagrams</h2>
+<div class="dia"><h3>Cell / कोशिका</h3><svg width="220" height="160"><ellipse cx="110" cy="80" rx="100" ry="65" fill="#fde68a" stroke="#7c3aed" stroke-width="3"/><circle cx="110" cy="80" r="28" fill="#c084fc"/><circle cx="60" cy="55" r="10" fill="#f87171"/><circle cx="165" cy="105" r="10" fill="#34d399"/><text x="88" y="85">Nucleus</text><text x="35" y="40">Mitochondria</text></svg></div>
+<div class="dia"><h3>Flower / पुष्प</h3><svg width="220" height="170"><circle cx="110" cy="70" r="18" fill="#facc15"/><g fill="#f472b6"><ellipse cx="110" cy="30" rx="18" ry="28"/><ellipse cx="110" cy="110" rx="18" ry="28"/><ellipse cx="70" cy="70" rx="28" ry="18"/><ellipse cx="150" cy="70" rx="28" ry="18"/></g><rect x="106" y="115" width="8" height="45" fill="green"/><text x="75" y="75">Ovary</text><text x="125" y="160">Stem</text></svg></div>
+<div class="dia"><h3>Atom / परमाणु</h3><svg width="220" height="170"><circle cx="110" cy="85" r="18" fill="#ef4444"/><ellipse cx="110" cy="85" rx="90" ry="35" fill="none" stroke="#2563eb"/><ellipse cx="110" cy="85" rx="90" ry="35" fill="none" stroke="#2563eb" transform="rotate(60 110 85)"/><ellipse cx="110" cy="85" rx="90" ry="35" fill="none" stroke="#2563eb" transform="rotate(120 110 85)"/><text x="88" y="90" fill="#fff">Nucleus</text></svg></div>
+<div class="dia"><h3>Electric Circuit</h3><svg width="240" height="140"><rect x="35" y="30" width="170" height="80" fill="none" stroke="#111" stroke-width="3"/><circle cx="120" cy="30" r="16" fill="#fde68a" stroke="#111"/><text x="112" y="35">💡</text><rect x="105" y="100" width="30" height="20" fill="#93c5fd"/><text x="100" y="135">Battery</text></svg></div></div>
+<div class="card"><h2>🦁 Zoology - 50</h2><div id="z"></div></div>
+<div class="card"><h2>🌿 Botany - 50</h2><div id="b"></div></div>
+<div class="card"><h2>🧪 Chemistry - 50</h2><div id="c"></div></div>
+<div class="card"><h2>⚡ Physics - 50</h2><div id="p"></div></div>
 <div class="card"><h2>🩹 First Aid</h2><p>Coming Soon...</p></div></div>
-<footer>© 2026 My BSc Notes Hub | Made for BSc Students</footer>
-<script>
-const Z=[
-"कोशिका का पावरहाउस किसे कहते हैं? / Powerhouse of cell?|माइटोकॉन्ड्रिया / Mitochondria",
-"मलेरिया किससे होता है? / Malaria is caused by?|प्लाज्मोडियम / Plasmodium",
-"मनुष्य में गुणसूत्र कितने होते हैं? / Chromosomes in human?|46 (23 जोड़ी)",
-"मेंडल कौन था? / Who was Mendel?|आनुवंशिकी के पिता / Father of Genetics",
-"TB किस जीवाणु से होता है? / TB is caused by?|Mycobacterium tuberculosis",
-"कोशिका की खोज किसने की? / Who discovered cell?|रॉबर्ट हुक / Robert Hooke",
-"DNA का पूरा नाम? / Full form of DNA?|Deoxyribonucleic Acid",
-"RNA का पूरा नाम? / Full form of RNA?|Ribonucleic Acid",
-"प्रोटीन बनाने का काम कौन करता है? / Protein synthesis site?|राइबोसोम / Ribosome",
-"कोशिका का नियंत्रण केंद्र? / Control centre of cell?|केन्द्रक / Nucleus",
-"गॉल्जी काय का काम? / Function of Golgi body?|पैकेजिंग / Packaging",
-"लाइसोसोम को क्या कहते हैं? / Lysosome is called?|आत्मघाती थैली / Suicidal bag",
-"अमीबा में गति किससे होती है? / Movement in Amoeba?|कूटपाद / Pseudopodia",
-"पैरामीशियम में गति? / Movement in Paramecium?|पक्ष्माभ / Cilia",
-"हाइड्रा किस संघ का है? / Hydra belongs to?|Cnidaria",
-"केंचुआ किस संघ का है? / Earthworm belongs to?|Annelida",
-"तिलचट्टा किस संघ का है? / Cockroach belongs to?|Arthropoda",
-"घोंघा किस संघ का है? / Snail belongs to?|Mollusca",
-"तारा मछली किस संघ की है? / Starfish belongs to?|Echinodermata",
-"मछली का हृदय कितने कक्ष का? / Heart chambers in fish?|2",
-"मेंढक का हृदय कितने कक्ष का? / Heart chambers in frog?|3",
-"मनुष्य का हृदय कितने कक्ष का? / Heart chambers in human?|4",
-"सबसे बड़ा स्तनधारी? / Largest mammal?|नीली व्हेल / Blue Whale",
-"सबसे छोटा पक्षी? / Smallest bird?|हमिंग बर्ड / Hummingbird",
-"रक्त का लाल रंग किससे? / Red colour of blood due to?|हीमोग्लोबिन / Haemoglobin",
-"रक्त का थक्का किससे बनता है? / Blood clotting by?|प्लेटलेट्स / Platelets",
-"इंसुलिन कहाँ से बनता है? / Insulin secreted from?|अग्न्याशय / Pancreas",
-"थायरॉक्सिन कहाँ से बनता है? / Thyroxine from?|थायरॉइड ग्रंथि / Thyroid",
-"मानव शरीर की सबसे बड़ी ग्रंथि? / Largest gland?|यकृत / Liver",
-"मानव शरीर की सबसे बड़ी हड्डी? / Largest bone?|फीमर / Femur",
-"मानव शरीर की सबसे छोटी हड्डी? / Smallest bone?|स्टेपीज / Stapes",
-"समसूत्री विभाजन कहाँ होता है? / Mitosis occurs in?|कायिक कोशिकाओं में / Somatic cells",
-"अर्धसूत्री विभाजन कहाँ होता है? / Meiosis occurs in?|जनन कोशिकाओं में / Germ cells",
-"क्रॉसिंग ओवर किस अवस्था में? / Crossing over in?|पैकीटीन / Pachytene",
-"DNA की द्विकुंडली मॉडल किसने दिया? / Double helix model by?|वाटसन और क्रिक / Watson & Crick",
-"जीन शब्द किसने दिया? / Term gene by?|जोहान्सन / Johannsen",
-"लिंग गुणसूत्र मनुष्य में? / Sex chromosomes in human?|XX महिला, XY पुरुष",
-"डाउन सिंड्रोम किससे होता है? / Down syndrome due to?|गुणसूत्र 21 की त्रिसूत्रता / Trisomy 21",
-"हीमोफीलिया कैसा रोग है? / Haemophilia is?|आनुवंशिक रोग / Genetic disease",
-"वर्गीकरण के पिता? / Father of Taxonomy?|कार्ल लिनियस / Carolus Linnaeus",
-"द्विनाम पद्धति किसने दी? / Binomial nomenclature by?|लिनियस / Linnaeus",
-"मनुष्य का वैज्ञानिक नाम? / Scientific name of human?|Homo sapiens",
-"मेंढक का वैज्ञानिक नाम? / Scientific name of frog?|Rana tigrina",
-"केंचुए का वैज्ञानिक नाम? / Scientific name of earthworm?|Pheretima posthuma",
-"मलेरिया का वाहक? / Vector of malaria?|मादा एनोफिलीज मच्छर / Female Anopheles",
-"डेंगू का वाहक? / Vector of dengue?|एडीज मच्छर / Aedes mosquito",
-"एड्स किस वायरस से होता है? / AIDS caused by?|HIV",
-"विटामिन D की कमी से? / Vitamin D deficiency causes?|रिकेट्स / Rickets",
-"विटामिन C की कमी से? / Vitamin C deficiency causes?|स्कर्वी / Scurvy",
-"आयोडीन की कमी से? / Iodine deficiency causes?|घेंघा / Goitre"];
-const B=[
-"प्रकाश संश्लेषण कहाँ होता है? / Photosynthesis occurs in?|हरितलवक / Chloroplast",
-"पौधों का हरा रंग किससे? / Green colour due to?|क्लोरोफिल / Chlorophyll",
-"शैवाल का अध्ययन क्या कहलाता है? / Study of algae?|Phycology",
-"कवक का अध्ययन? / Study of fungi?|Mycology",
-"ब्रायोफाइटा को क्या कहते हैं? / Bryophyta are called?|पादप जगत के उभयचर / Amphibians of plant kingdom",
-"टेरिडोफाइटा का उदाहरण? / Example of Pteridophyta?|फर्न / Fern",
-"जिम्नोस्पर्म का उदाहरण? / Example of Gymnosperm?|पाइनस / Pinus",
-"एंजियोस्पर्म का अर्थ? / Angiosperm means?|ढके हुए बीज / Covered seeds",
-"एकबीजपत्री का उदाहरण? / Example of monocot?|गेहूँ, मक्का / Wheat, Maize",
-"द्विबीजपत्री का उदाहरण? / Example of dicot?|चना, मटर / Gram, Pea",
-"पुष्प का नर भाग? / Male part of flower?|पुंकेसर / Stamen",
-"पुष्प का मादा भाग? / Female part of flower?|स्त्रीकेसर / Pistil",
-"परागण क्या है? / What is pollination?|पराग का वर्तिकाग्र तक पहुँचना",
-"निषेचन कहाँ होता है? / Fertilization occurs in?|बीजांड में / Ovule",
-"दोहरा निषेचन किसमें होता है? / Double fertilization in?|एंजियोस्पर्म में",
-"जड़ का काम? / Function of root?|जल अवशोषण / Water absorption",
-"तने का काम? / Function of stem?|सहारा और संवहन / Support & conduction",
-"पत्ती का काम? / Function of leaf?|प्रकाश संश्लेषण / Photosynthesis",
-"जाइलम का काम? / Function of xylem?|जल का संवहन / Water conduction",
-"फ्लोएम का काम? / Function of phloem?|भोजन का संवहन / Food conduction",
-"रंध्र का काम? / Function of stomata?|गैसों का आदान-प्रदान",
-"वाष्पोत्सर्जन क्या है? / What is transpiration?|पत्तियों से जल की हानि",
-"श्वसन में गैस निकलती है? / Gas released in respiration?|CO2",
-"प्रकाश संश्लेषण में गैस निकलती है? / Gas released in photosynthesis?|O2",
-"क्लोरोफिल में धातु कौन सी है? / Metal in chlorophyll?|मैग्नीशियम / Magnesium",
-"हीमोग्लोबिन में धातु? / Metal in haemoglobin?|लोहा / Iron",
-"पादप हार्मोन ऑक्सिन का काम? / Auxin function?|वृद्धि / Growth",
-"फलों को पकाने वाला हार्मोन? / Fruit ripening hormone?|एथिलीन / Ethylene",
-"बीज अंकुरण के लिए जरूरी? / Needed for germination?|जल, वायु, तापमान",
-"आम का वैज्ञानिक नाम? / Scientific name of mango?|Mangifera indica",
-"नीम का वैज्ञानिक नाम? / Scientific name of neem?|Azadirachta indica",
-"गेहूँ का वैज्ञानिक नाम? / Scientific name of wheat?|Triticum aestivum",
-"चावल का वैज्ञानिक नाम? / Scientific name of rice?|Oryza sativa",
-"सरसों का वैज्ञानिक नाम? / Scientific name of mustard?|Brassica campestris",
-"कवक में कोशिका भित्ति किससे बनी है? / Fungal cell wall made of?|काइटिन / Chitin",
-"पादप कोशिका भित्ति किससे बनी है? / Plant cell wall made of?|सेल्यूलोज / Cellulose",
-"यीस्ट किसका उदाहरण है? / Yeast is example of?|कवक / Fungus",
-"मशरूम किसका उदाहरण है? / Mushroom is example of?|कवक / Fungus",
-"लाइकेन किससे बनता है? / Lichen is made of?|शैवाल + कवक / Algae + Fungus",
-"स्पाइरोगाइरा क्या है? / Spirogyra is?|हरा शैवाल / Green algae",
-"वॉल्वॉक्स क्या है? / Volvox is?|कॉलोनी शैवाल / Colonial algae",
-"साइकस किस समूह का है? / Cycas belongs to?|जिम्नोस्पर्म / Gymnosperm",
-"मार्सीलिया क्या है? / Marsilea is?|जलीय फर्न / Aquatic fern",
-"रिक्सिया क्या है? / Riccia is?|ब्रायोफाइट / Bryophyte",
-"फ्यूनेरिया क्या है? / Funaria is?|मॉस / Moss",
-"पादप जगत के पिता? / Father of Botany?|थियोफ्रेस्टस / Theophrastus",
-"भारतीय वनस्पति विज्ञान के पिता? / Father of Indian Botany?|विलियम रॉक्सबर्ग",
-"हर्बेरियम क्या है? / What is herbarium?|सूखे पौधों का संग्रह",
-"वर्गीकरण की सबसे छोटी इकाई? / Smallest unit of classification?|जाति / Species",
-"पौधों में वृद्धि कहाँ से होती है? / Growth in plants from?|विभज्योतक / Meristem"];
-function show(id,a){document.getElementById(id).innerHTML=a.map((x,i)=>{let p=x.split("|");return `<details><summary>${i+1}. ${p[0]}</summary><p>✅ ${p[1]}</p></details>`}).join("")}
-show("z",Z);show("b",B);
+<footer>© 2026 My BSc Notes Hub</footer><script>
+const Z=["कोशिका का पावरहाउस? / Powerhouse of cell?|माइटोकॉन्ड्रिया","मलेरिया किससे? / Malaria caused by?|प्लाज्मोडियम","मनुष्य में गुणसूत्र? / Human chromosomes?|46","मेंडल कौन था? / Mendel?|आनुवंशिकी के पिता","TB किससे? / TB caused by?|Mycobacterium","कोशिका की खोज? / Cell discovered by?|रॉबर्ट हुक","DNA पूरा नाम? / DNA full form?|Deoxyribonucleic Acid","RNA पूरा नाम? / RNA?|Ribonucleic Acid","प्रोटीन कहाँ बनता है? / Protein synthesis?|राइबोसोम","नियंत्रण केंद्र? / Control centre?|केन्द्रक","गॉल्जी काय काम? / Golgi function?|पैकेजिंग","लाइसोसोम? / Lysosome?|आत्मघाती थैली","अमीबा गति? / Amoeba movement?|कूटपाद","पैरामीशियम गति? / Paramecium?|पक्ष्माभ","हाइड्रा संघ? / Hydra phylum?|Cnidaria","केंचुआ संघ? / Earthworm?|Annelida","तिलचट्टा संघ? / Cockroach?|Arthropoda","घोंघा संघ? / Snail?|Mollusca","तारा मछली? / Starfish?|Echinodermata","मछली हृदय कक्ष? / Fish heart?|2","मेंढक हृदय? / Frog heart?|3","मनुष्य हृदय? / Human heart?|4","सबसे बड़ा स्तनधारी? / Largest mammal?|नीली व्हेल","सबसे छोटा पक्षी? / Smallest bird?|हमिंग बर्ड","रक्त लाल रंग? / Blood red due to?|हीमोग्लोबिन","रक्त थक्का? / Clotting?|प्लेटलेट्स","इंसुलिन कहाँ से? / Insulin from?|अग्न्याशय","थायरॉक्सिन? / Thyroxine?|थायरॉइड","सबसे बड़ी ग्रंथि? / Largest gland?|यकृत","सबसे बड़ी हड्डी? / Largest bone?|फीमर","सबसे छोटी हड्डी? / Smallest bone?|स्टेपीज","समसूत्री विभाजन? / Mitosis in?|कायिक कोशिका","अर्धसूत्री विभाजन? / Meiosis in?|जनन कोशिका","क्रॉसिंग ओवर? / Crossing over?|पैकीटीन","DNA मॉडल? / DNA model?|वाटसन-क्रिक","जीन शब्द? / Term gene?|जोहान्सन","लिंग गुणसूत्र? / Sex chromosomes?|XX, XY","डाउन सिंड्रोम? / Down syndrome?|Trisomy 21","हीमोफीलिया? / Haemophilia?|आनुवंशिक रोग","वर्गीकरण पिता? / Father of Taxonomy?|लिनियस","द्विनाम पद्धति? / Binomial?|लिनियस","मनुष्य वैज्ञानिक नाम? / Human name?|Homo sapiens","मेंढक नाम? / Frog name?|Rana tigrina","केंचुआ नाम? / Earthworm name?|Pheretima","मलेरिया वाहक? / Malaria vector?|मादा एनोफिलीज","डेंगू वाहक? / Dengue vector?|एडीज","एड्स वायरस? / AIDS virus?|HIV","विटामिन D कमी? / Vitamin D?|रिकेट्स","विटामिन C कमी? / Vitamin C?|स्कर्वी","आयोडीन कमी? / Iodine?|घेंघा"];
+const B=["प्रकाश संश्लेषण कहाँ? / Photosynthesis in?|हरितलवक","हरा रंग किससे? / Green due to?|क्लोरोफिल","शैवाल अध्ययन? / Algae study?|Phycology","कवक अध्ययन? / Fungi study?|Mycology","ब्रायोफाइटा? / Bryophyta called?|उभयचर पौधे","टेरिडोफाइटा उदाहरण? / Pteridophyta?|फर्न","जिम्नोस्पर्म उदाहरण? / Gymnosperm?|पाइनस","एंजियोस्पर्म अर्थ? / Angiosperm?|ढके बीज","एकबीजपत्री? / Monocot?|गेहूँ","द्विबीजपत्री? / Dicot?|चना","नर भाग? / Male part?|पुंकेसर","मादा भाग? / Female part?|स्त्रीकेसर","परागण? / Pollination?|पराग का वर्तिकाग्र तक जाना","निषेचन कहाँ? / Fertilization?|बीजांड","दोहरा निषेचन? / Double fertilization?|एंजियोस्पर्म","जड़ काम? / Root function?|जल अवशोषण","तना काम? / Stem?|सहारा, संवहन","पत्ती काम? / Leaf?|प्रकाश संश्लेषण","जाइलम काम? / Xylem?|जल संवहन","फ्लोएम काम? / Phloem?|भोजन संवहन","रंध्र काम? / Stomata?|गैस विनिमय","वाष्पोत्सर्जन? / Transpiration?|जल हानि","श्वसन गैस? / Respiration gas?|CO2","प्रकाश संश्लेषण गैस? / Photosynthesis gas?|O2","क्लोरोफिल धातु? / Chlorophyll metal?|Mg","हीमोग्लोबिन धातु? / Haemoglobin metal?|Fe","ऑक्सिन काम? / Auxin?|वृद्धि","फल पकाने हार्मोन? / Ripening hormone?|एथिलीन","अंकुरण जरूरत? / Germination needs?|जल, वायु, ताप","आम नाम? / Mango name?|Mangifera indica","नीम नाम? / Neem?|Azadirachta indica","गेहूँ नाम? / Wheat?|Triticum aestivum","चावल नाम? / Rice?|Oryza sativa","सरसों नाम? / Mustard?|Brassica","कवक भित्ति? / Fungal wall?|काइटिन","पादप भित्ति? / Plant wall?|सेल्यूलोज","यीस्ट? / Yeast?|कवक","मशरूम? / Mushroom?|कवक","लाइकेन? / Lichen?|शैवाल+कवक","स्पाइरोगाइरा? / Spirogyra?|हरा शैवाल","वॉल्वॉक्स? / Volvox?|कॉलोनी शैवाल","साइकस? / Cycas?|जिम्नोस्पर्म","मार्सीलिया? / Marsilea?|जलीय फर्न","रिक्सिया? / Riccia?|ब्रायोफाइट","फ्यूनेरिया? / Funaria?|मॉस","वनस्पति पिता? / Father of Botany?|थियोफ्रेस्टस","भारतीय वनस्पति पिता? / Indian Botany father?|रॉक्सबर्ग","हर्बेरियम? / Herbarium?|सूखे पौधों का संग्रह","छोटी वर्गीकरण इकाई? / Smallest unit?|जाति","वृद्धि ऊतक? / Growth tissue?|विभज्योतक"];
+const C=["जल का सूत्र? / Formula of water?|H2O","ऑक्सीजन प्रतीक? / Oxygen symbol?|O","हाइड्रोजन परमाणु क्रमांक? / H atomic number?|1","कार्बन परमाणु क्रमांक? / Carbon?|6","Na किसका प्रतीक है? / Na is?|सोडियम","Fe किसका प्रतीक? / Fe is?|लोहा","Au किसका प्रतीक? / Au is?|सोना","Ag किसका प्रतीक? / Ag is?|चाँदी","pH 7 का अर्थ? / pH 7 means?|उदासीन","अम्ल का pH? / Acid pH?|7 से कम","क्षार का pH? / Base pH?|7 से अधिक","HCl क्या है? / HCl is?|हाइड्रोक्लोरिक अम्ल","H2SO4 क्या है? / H2SO4?|सल्फ्यूरिक अम्ल","NaOH क्या है? / NaOH?|कास्टिक सोडा","नमक का सूत्र? / Salt formula?|NaCl","CO2 क्या है? / CO2?|कार्बन डाइऑक्साइड","CH4 क्या है? / CH4?|मीथेन","NH3 क्या है? / NH3?|अमोनिया","इलेक्ट्रॉन खोज? / Electron discovered by?|जे.जे. थॉमसन","प्रोटॉन खोज? / Proton by?|रदरफोर्ड","न्यूट्रॉन खोज? / Neutron by?|चैडविक","परमाणु मॉडल? / Atomic model?|बोर मॉडल","आवर्त सारणी पिता? / Periodic table father?|मेंडलीव","सबसे हल्की गैस? / Lightest gas?|हाइड्रोजन","सबसे भारी प्राकृतिक तत्व? / Heaviest natural?|यूरेनियम","हीरा किससे बना है? / Diamond made of?|कार्बन","ग्रेफाइट किससे? / Graphite?|कार्बन","जंग किससे लगती है? / Rust due to?|ऑक्सीजन+जल","दहन के लिए गैस? / Gas for burning?|ऑक्सीजन","आग बुझाने गैस? / Fire extinguisher gas?|CO2","मोल अवधारणा? / Mole value?|6.022×10²³","एवोगैड्रो संख्या? / Avogadro number?|6.022×10²³","STP पर ताप? / STP temperature?|273 K","0°C कितना K? / 0°C in K?|273.15 K","एथेनॉल सूत्र? / Ethanol?|C2H5OH","ग्लूकोज सूत्र? / Glucose?|C6H12O6","यूरिया सूत्र? / Urea?|CO(NH2)2","बेकिंग सोडा? / Baking soda?|NaHCO3","धावन सोडा? / Washing soda?|Na2CO3","प्लास्टर ऑफ पेरिस? / POP?|CaSO4·½H2O","चूना पत्थर? / Limestone?|CaCO3","सिरका में अम्ल? / Vinegar acid?|एसीटिक अम्ल","नींबू में अम्ल? / Lemon acid?|साइट्रिक अम्ल","दही में अम्ल? / Curd acid?|लैक्टिक अम्ल","चींटी डंक में? / Ant sting?|फॉर्मिक अम्ल","सहसंयोजक बंध? / Covalent bond?|इलेक्ट्रॉन साझेदारी","आयनिक बंध? / Ionic bond?|इलेक्ट्रॉन स्थानांतरण","ऑक्सीकरण अर्थ? / Oxidation?|ऑक्सीजन जुड़ना / इलेक्ट्रॉन खोना","अपचयन अर्थ? / Reduction?|इलेक्ट्रॉन पाना","उत्प्रेरक काम? / Catalyst?|अभिक्रिया तेज करना"];
+const P=["SI मात्रक लंबाई? / SI unit length?|मीटर","द्रव्यमान SI मात्रक? / Mass unit?|किलोग्राम","समय SI मात्रक? / Time unit?|सेकंड","बल SI मात्रक? / Force unit?|न्यूटन","ऊर्जा SI मात्रक? / Energy unit?|जूल","शक्ति SI मात्रक? / Power unit?|वाट","दाब SI मात्रक? / Pressure unit?|पास्कल","चाल सूत्र? / Speed formula?|दूरी/समय","वेग सूत्र? / Velocity?|विस्थापन/समय","त्वरण सूत्र? / Acceleration?|वेग परिवर्तन/समय","न्यूटन पहला नियम? / First law?|जड़त्व का नियम","न्यूटन दूसरा नियम? / Second law?|F=ma","न्यूटन तीसरा नियम? / Third law?|क्रिया-प्रतिक्रिया","गुरुत्व त्वरण g? / Value of g?|9.8 m/s²","प्रकाश चाल? / Speed of light?|3×10⁸ m/s","ध्वनि चाल हवा में? / Speed of sound?|343 m/s","ऊर्जा सूत्र गतिज? / Kinetic energy?|½mv²","स्थितिज ऊर्जा? / Potential energy?|mgh","कार्य सूत्र? / Work?|बल×विस्थापन","शक्ति सूत्र? / Power?|कार्य/समय","ओम का नियम? / Ohm law?|V=IR","धारा मात्रक? / Current unit?|एम्पीयर","वोल्टेज मात्रक? / Voltage unit?|वोल्ट","प्रतिरोध मात्रक? / Resistance unit?|ओम Ω","आवृत्ति मात्रक? / Frequency unit?|हर्ट्ज","तरंगदैर्ध्य प्रतीक? / Wavelength symbol?|λ","दर्पण सूत्र? / Mirror formula?|1/f=1/v+1/u","लेंस शक्ति मात्रक? / Lens power unit?|डायोप्टर","उत्तल लेंस? / Convex lens?|अभिसारी","अवतल लेंस? / Concave lens?|अपसारी","प्रकाश परावर्तन नियम? / Reflection law?|आपतन कोण=परावर्तन कोण","अपवर्तन कारण? / Refraction due to?|चाल में परिवर्तन","इंद्रधनुष कारण? / Rainbow due to?|विक्षेपण","प्रिज्म काम? / Prism?|प्रकाश विभाजन","ऊष्मा मात्रक? / Heat unit?|जूल","ताप मात्रक SI? / Temperature SI?|केल्विन","जल क्वथनांक? / Boiling point water?|100°C","जल हिमांक? / Freezing point?|0°C","घनत्व सूत्र? / Density?|द्रव्यमान/आयतन","दाब सूत्र? / Pressure?|बल/क्षेत्रफल","आर्किमिडीज सिद्धांत? / Archimedes?|उत्प्लावन बल","सरल लोलक आवर्तकाल? / Pendulum period?|2π√(l/g)","आवृत्ति-आवर्तकाल संबंध? / f and T?|f=1/T","चुंबक ध्रुव? / Magnet poles?|उत्तर-दक्षिण","पृथ्वी चुंबकीय क्षेत्र? / Earth magnetic?|चुंबक जैसा","विद्युत मोटर सिद्धांत? / Motor principle?|चुंबकीय बल","जनरेटर सिद्धांत? / Generator?|विद्युत चुंबकीय प्रेरण","X-ray खोज? / X-ray discovered by?|रॉन्टजन","रेडियोधर्मिता खोज? / Radioactivity by?|बेकुरल","E=mc² किसने दिया? / E=mc² by?|आइंस्टीन"];
+function s(id,a){document.getElementById(id).innerHTML=a.map((x,i)=>{let p=x.split("|");return `<details><summary>${i+1}. ${p[0]}</summary><p>✅ ${p[1]}</p></details>`}).join("")}s("z",Z);s("b",B);s("c",C);s("p",P);
 </script></body></html>
