@@ -54,4 +54,24 @@ let dbtn=document.createElement('button');dbtn.innerText='🖼️ HD Diagrams - 
 dbtn.style.cssText='display:block;width:100%;padding:18px;margin:12px 0;font-size:20px;font-weight:bold;border:0;border-radius:15px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff';
 dbtn.onclick=()=>{menu.style.display='none';document.querySelectorAll('.card').forEach(x=>x.style.display='none');dcard.style.display='block';window.scrollTo(0,0)};
 menu.appendChild(dbtn);
+  </script><script>
+document.querySelectorAll('img').forEach(im=>{
+ if(im.src.includes('Animal_cell_numbered'))im.src='https://commons.wikimedia.org/wiki/Special:FilePath/Animal_cell_structure_en.svg?width=1000';
+ if(im.src.includes('Plant_cell_diagram'))im.src='https://commons.wikimedia.org/wiki/Special:FilePath/Plant_cell_structure-en.svg?width=1000';
+ if(im.src.includes('Eye_schematic'))im.src='https://commons.wikimedia.org/wiki/Special:FilePath/Schematic_diagram_of_the_human_eye_en.svg?width=1000';
+});
+let hindi={
+"Animal Cell":"🇮🇳 <b>जंतु कोशिका:</b> केन्द्रक = नियंत्रण केंद्र, DNA रहता है। माइटोकॉन्ड्रिया = ऊर्जा घर, ATP बनाता है। राइबोसोम = प्रोटीन बनाता है। गॉल्जी काय = पैकिंग करके भेजता है। कोशिका झिल्ली = अंदर-बाहर आने-जाने पर नियंत्रण।",
+"Plant Cell":"🇮🇳 <b>पादप कोशिका:</b> कोशिका भित्ति = मज़बूती देती है। हरितलवक = प्रकाश संश्लेषण से खाना बनाता है। बड़ी रसधानी = पानी जमा रखती है। केन्द्रक = नियंत्रण केंद्र।",
+"Human Heart":"🇮🇳 <b>मानव हृदय:</b> 4 कक्ष होते हैं, ऊपर 2 अलिंद, नीचे 2 निलय। दायाँ भाग गंदा खून, बायाँ भाग साफ़ खून ले जाता है। महाधमनी सबसे बड़ी धमनी है।",
+"Flower":"🇮🇳 <b>पुष्प:</b> पुंकेसर नर भाग है, पराग बनाता है। स्त्रीकेसर मादा भाग है। अंडाशय से फल और बीजांड से बीज बनता है। पंखुड़ी कीड़ों को बुलाती है।",
+"Leaf":"🇮🇳 <b>पत्ती:</b> रंध्र से गैस का आना-जाना होता है। द्वार कोशिका रंध्र खोलती-बंद करती है। जाइलम पानी लाता है, फ्लोएम खाना ले जाता है।",
+"DNA":"🇮🇳 <b>DNA:</b> दोहरी कुंडली जैसी बनावट होती है। A-T और G-C की जोड़ी बनती है। जीन DNA का छोटा हिस्सा है जो लक्षण देता है।",
+"Neuron":"🇮🇳 <b>तंत्रिका कोशिका:</b> डेंड्राइट संदेश लेता है, एक्सॉन संदेश आगे भेजता है। माइलिन आवरण संदेश को तेज़ करता है।",
+"Human Eye":"🇮🇳 <b>मानव नेत्र:</b> कॉर्निया से रोशनी अंदर जाती है। लेंस फोकस करता है। रेटिना पर तस्वीर बनती है। आइरिस आँख का रंग और रोशनी का नियंत्रण करता है।"
+};
+document.querySelectorAll('.dia').forEach(d=>{
+ let t=d.querySelector('h3')?d.querySelector('h3').innerText:'';
+ for(let k in hindi){if(t.includes(k)&&!d.innerHTML.includes('🇮🇳')){d.innerHTML+='<div style="text-align:left;background:#ecfdf5;padding:10px;border-radius:10px;margin-top:8px">'+hindi[k]+'</div>'}}
+});
   </script></body></html>
