@@ -36,4 +36,22 @@ cards.forEach((c,i)=>{
   c.prepend(back);
   c.style.display='none';
 });
+  </script><script>
+let dcard=document.createElement('div');dcard.className='card';dcard.style.display='none';
+let diagrams=[
+["🦠 Animal Cell","Animal_cell_numbered.svg","Nucleus: control centre, DNA rehta hai|Mitochondria: energy (ATP) banata hai|Ribosome: protein banata hai|Golgi Body: packing aur bhejna|Cell Membrane: andar-bahar control"],
+["🌿 Plant Cell","Plant_cell_diagram.svg","Cell Wall: mazbooti deti hai, cellulose ki bani|Chloroplast: photosynthesis, khana banana|Vacuole: bada, pani store karta hai|Nucleus: control centre"],
+["❤️ Human Heart","Diagram_of_the_human_heart_(cropped).svg","4 chamber: 2 Atrium upar, 2 Ventricle neeche|Right side: ganda khoon (bina oxygen)|Left side: saaf khoon (oxygen wala)|Aorta: sabse badi dhamanī"],
+["🌸 Flower","Mature_flower_diagram.svg","Stamen: nar bhag, pollen banata hai|Pistil/Carpel: mada bhag|Ovary: isse phal banta hai|Ovule: isse beej banta hai|Petal: keede ko bulata hai"],
+["🍃 Leaf","Leaf_anatomy.svg","Stomata: gas ka aana-jana|Guard Cell: stomata kholna-band karna|Xylem: pani lana|Phloem: khana le jana|Mesophyll: photosynthesis yahi hota hai"],
+["🧬 DNA","DNA_simple2.svg","Double Helix: ghumavdar seedhi jaisa|Base: A-T aur G-C jodi banti hai|Sugar-Phosphate: bahari hissa|Gene: DNA ka chhota hissa, lakshan deta hai"],
+["🧠 Neuron","Neuron_Hand-tuned.svg","Dendrite: signal leta hai|Cell Body: nucleus yahan hai|Axon: signal aage bhejta hai|Myelin Sheath: signal tez karta hai"],
+["👁️ Human Eye","Eye_schematic.svg","Cornea: sabse aage, roshni andar|Lens: focus karta hai|Retina: tasveer yahi banti hai|Iris: aankh ka rang, roshni control"]
+];
+dcard.innerHTML='<button onclick="document.querySelectorAll(\'.card\').forEach(x=>x.style.display=\'none\');menu.style.display=\'block\'" style="padding:12px 20px;margin-bottom:15px;font-weight:bold;border:0;border-radius:10px;background:#6d28d9;color:#fff">⬅ Back - Home</button><h2>🖼️ HD Diagrams with Details</h2>'+diagrams.map(d=>`<div class="dia"><h3>${d[0]}</h3><img src="https://commons.wikimedia.org/wiki/Special:FilePath/${d[1]}?width=1000" style="width:100%;border-radius:10px;background:#fff"><div style="text-align:left">${d[2].split('|').map(p=>'✅ '+p+'<br>').join('')}</div></div>`).join('');
+document.querySelector('.box').appendChild(dcard);
+let dbtn=document.createElement('button');dbtn.innerText='🖼️ HD Diagrams - Full Details';
+dbtn.style.cssText='display:block;width:100%;padding:18px;margin:12px 0;font-size:20px;font-weight:bold;border:0;border-radius:15px;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#fff';
+dbtn.onclick=()=>{menu.style.display='none';document.querySelectorAll('.card').forEach(x=>x.style.display='none');dcard.style.display='block';window.scrollTo(0,0)};
+menu.appendChild(dbtn);
   </script></body></html>
