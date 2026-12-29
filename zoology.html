@@ -64,5 +64,16 @@ setTimeout(()=>{
   });
  },1500);
 },1600);
+</script><script>
+document.addEventListener('click',function(e){
+ if(e.target.tagName==='BUTTON' && e.target.innerText.includes('Suno')){
+  speechSynthesis.cancel();
+  let d=e.target.closest('details');
+  let t=d.innerText.replace('Suno - Hindi me','').replace(/🇮🇳|🇬🇧|✅/g,'');
+  let u=new SpeechSynthesisUtterance(t);
+  u.lang='hi-IN'; u.rate=0.9;
+  speechSynthesis.speak(u);
+ }
+});
 </script></body>
 </html>
