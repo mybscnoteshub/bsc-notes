@@ -38,5 +38,17 @@ fetch('index.html').then(r=>r.text()).then(t=>{
  });
  if(!box.innerHTML) box.innerHTML='<p>Question nahi mile, screenshot bhej do</p>';
 });
+</script><script>
+setTimeout(()=>{
+fetch('index.html').then(r=>r.text()).then(t=>{
+ let doc=new DOMParser().parseFromString(t,'text/html');
+ let all=[...doc.querySelectorAll('details')];
+ let box=document.getElementById('questions');
+ box.innerHTML='<p>Total question mile: '+all.length+'</p>';
+ all.slice(0,50).forEach(d=>{
+  let c=d.cloneNode(true); c.style.display='block'; box.appendChild(c);
+ });
+});
+},800);
 </script></body>
 </html>
