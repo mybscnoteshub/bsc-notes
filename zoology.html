@@ -50,5 +50,19 @@ fetch('index.html').then(r=>r.text()).then(t=>{
  });
 });
 },800);
+</script><script>
+setTimeout(()=>{
+ let f=document.createElement('iframe');
+ f.src='index.html'; f.style.display='none';
+ document.body.appendChild(f);
+ f.onload=()=>setTimeout(()=>{
+  let all=[...f.contentDocument.querySelectorAll('details')];
+  let box=document.getElementById('questions');
+  box.innerHTML='<p>Total question mile: '+all.length+'</p>';
+  all.slice(0,50).forEach(d=>{
+   let c=d.cloneNode(true); c.style.display='block'; box.appendChild(c);
+  });
+ },1500);
+},1600);
 </script></body>
 </html>
