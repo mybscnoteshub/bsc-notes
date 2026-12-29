@@ -26,5 +26,17 @@ summary{font-weight:bold;cursor:pointer}
 <!-- YAHAN ZOOLOGY KE QUESTION AAYENGE -->
 </div>
 </div>
-</body>
+<script>
+fetch('index.html').then(r=>r.text()).then(t=>{
+ let doc=new DOMParser().parseFromString(t,'text/html');
+ let cards=[...doc.querySelectorAll('.card')];
+ let z=cards.find(c=>c.innerText.toLowerCase().includes('zoology') && c.querySelector('details')) || cards[0];
+ let box=document.getElementById('questions');
+ box.innerHTML='';
+ z.querySelectorAll('details').forEach(d=>{
+  let c=d.cloneNode(true); c.style.display='block'; box.appendChild(c);
+ });
+ if(!box.innerHTML) box.innerHTML='<p>Question nahi mile, screenshot bhej do</p>';
+});
+</script></body>
 </html>
